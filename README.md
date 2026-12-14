@@ -1,12 +1,12 @@
 # DataParl’ — Brand guidelines
 
-Proposition multisite v1.1 · 14 décembre 2026 · à valider.
+Charte multisite v1.1.0 · validée le 14 décembre 2026.
 
 ![Identités](preview.svg)
 
 ## Principes
 
-Conserver le monogramme Σ’ et les couleurs réelles des produits. Ne pas modifier les interfaces ni activer un sous-domaine depuis ce référentiel. Jobs : prune #4E2E53 et lavande #E4BDE9. Assistant : marque ponctuée à grande taille, pleine pour les favicons. WWW : marine #14295C, Presse : jaune et encre (proposition), Forms : or pâle et ocre (proposition). Admin et Webmail partagent le rouge ; Mail et Data partagent le marine profond. Le jaune reste la signature de la marque dans les interfaces. Aucun changement de production.
+Conserver le monogramme Σ’ et les couleurs réelles des produits. Ne pas modifier les interfaces ni activer un sous-domaine depuis ce référentiel. Jobs : prune #4E2E53 et lavande #E4BDE9. Assistant : marque ponctuée à grande taille, pleine pour les favicons. WWW : marine #14295C, Presse : jaune et encre, Forms : or pâle et ocre. Admin et Webmail partagent le rouge ; Mail et Data partagent le marine profond. Le jaune reste la signature de la marque dans les interfaces. Aucun changement de production.
 
 | Service | Fond | Monogramme | Statut | Provenance |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ python -m pip install -r requirements.txt
 python scripts/build.py
 ```
 
-Les sorties sont dans dist/ ; les binaires ne sont pas inclus dans cette proposition GitHub. Les manifestes sont générés uniquement pour les services explicitement listés. Les services techniques et de redirection ne nécessitent pas de PWA.
+Les sorties sont dans dist/ ; les binaires générés ne sont pas versionnés dans ce dépôt. Les manifestes sont générés uniquement pour les services explicitement listés. Les services techniques et de redirection ne nécessitent pas de PWA.
 
 ## Sources
 
@@ -53,8 +53,17 @@ Les sorties sont dans dist/ ; les binaires ne sont pas inclus dans cette proposi
 - webapp/app/favicon.ico/route.ts : couleurs des anciens favicons.
 - webapp/public/media/logos/assistant/sigma.svg : tracé de référence.
 
-Les autres associations sont des propositions, non des couleurs actuellement vérifiées en production. Assistant est réservé, API reste en pause, data reste technique. Drive et survey réutilisent leurs identités de destination ; chat est un alias proposé à confirmer.
+Les associations graphiques sont validées pour cette version du référentiel ; elles ne constituent pas une vérification des couleurs effectivement déployées. Assistant est réservé, API reste en pause, data reste technique. Drive et survey réutilisent leurs identités de destination ; chat est un alias proposé à confirmer.
 
 ## Intégration
 
-Copier les fichiers générés dans le service concerné ; vérifier MIME, statuts HTTP, balises link, cache, contraste et rendu 16/32 px. Ne pas écraser les logos textuels des interfaces. Le pack fournit des monogrammes, pas une refonte typographique des marques existantes. Ne pas déployer avant validation de la palette.
+Copier les fichiers générés dans le service concerné ; vérifier MIME, statuts HTTP, balises link, cache, contraste et rendu 16/32 px. Ne pas écraser les logos textuels des interfaces. Le pack fournit des monogrammes, pas une refonte typographique des marques existantes. Les intégrations et déploiements dans les dépôts applicatifs sont des opérations distinctes ; vérifier les résultats avant leur mise en production.
+
+## Gouvernance et droits
+
+- [LICENSE](LICENSE) : droits réservés sur les éléments de marque et le contenu du dépôt ; aucune licence libre n’a été sélectionnée.
+- [CONTRIBUTING.md](CONTRIBUTING.md) : processus de contribution, validation et tests.
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) : règles de conduite.
+- [SECURITY.md](SECURITY.md) : signalement confidentiel des vulnérabilités.
+
+La licence ODbL applicable aux données DataParl’ ne s’étend pas automatiquement aux logos ni à ce référentiel graphique. Éditeur : Public Data Network (PDN).

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0-proposal",
+  "version": "1.1.0",
   "aliases": {
     "drive": "media",
     "survey": "forms",
@@ -14,7 +14,8 @@
       "foreground": "#FFFFFF",
       "border": null,
       "status": "public",
-      "evidence": "user choice"
+      "evidence": "user choice",
+      "paletteApproved": true
     },
     "jobs": {
       "name": "DataParl’ Jobs",
@@ -23,7 +24,8 @@
       "foreground": "#E4BDE9",
       "border": null,
       "status": "public",
-      "evidence": "confirmed colors"
+      "evidence": "confirmed colors",
+      "paletteApproved": true
     },
     "my": {
       "name": "DataParl’ — Mon espace",
@@ -32,7 +34,8 @@
       "foreground": "#FFFFFF",
       "border": null,
       "status": "private",
-      "evidence": "proposal"
+      "evidence": "proposal",
+      "paletteApproved": true
     },
     "admin": {
       "name": "DataParl’ — Administration",
@@ -41,7 +44,8 @@
       "foreground": "#FFFFFF",
       "border": null,
       "status": "private",
-      "evidence": "existing favicon colors"
+      "evidence": "existing favicon colors",
+      "paletteApproved": true
     },
     "presse": {
       "name": "DataParl’ — Presse",
@@ -50,7 +54,8 @@
       "foreground": "#071A41",
       "border": null,
       "status": "public",
-      "evidence": "proposal based on Presse CSS and brand palette"
+      "evidence": "proposal based on Presse CSS and brand palette",
+      "paletteApproved": true
     },
     "media": {
       "name": "DataParl’ Media",
@@ -59,7 +64,8 @@
       "foreground": "#071A41",
       "border": "#071A41",
       "status": "selective",
-      "evidence": "existing favicon colors"
+      "evidence": "existing favicon colors",
+      "paletteApproved": true
     },
     "api": {
       "name": "DataParl’ API",
@@ -68,7 +74,8 @@
       "foreground": "#164DFF",
       "border": "#164DFF",
       "status": "paused",
-      "evidence": "proposal"
+      "evidence": "proposal",
+      "paletteApproved": true
     },
     "assistant": {
       "name": "DataParl’ Assistant",
@@ -77,7 +84,8 @@
       "foreground": "#FFD23F",
       "border": null,
       "status": "reserved",
-      "evidence": "proposal"
+      "evidence": "proposal",
+      "paletteApproved": true
     },
     "forms": {
       "name": "DataParl’ — Formulaires",
@@ -86,7 +94,8 @@
       "foreground": "#795600",
       "border": null,
       "status": "selective",
-      "evidence": "proposal based on Forms CSS"
+      "evidence": "proposal based on Forms CSS",
+      "paletteApproved": true
     },
     "auth": {
       "name": "DataParl’ — Connexion",
@@ -95,7 +104,8 @@
       "foreground": "#164DFF",
       "border": null,
       "status": "private",
-      "evidence": "proposal"
+      "evidence": "proposal",
+      "paletteApproved": true
     },
     "webmail": {
       "name": "DataParl’ Webmail",
@@ -104,7 +114,8 @@
       "foreground": "#FFFFFF",
       "border": null,
       "status": "private",
-      "evidence": "user choice — same as admin"
+      "evidence": "user choice — same as admin",
+      "paletteApproved": true
     },
     "mail": {
       "name": "DataParl’ Mail",
@@ -113,7 +124,8 @@
       "foreground": "#A9B4CC",
       "border": null,
       "status": "technical",
-      "evidence": "user choice — same as data"
+      "evidence": "user choice — same as data",
+      "paletteApproved": true
     },
     "raw": {
       "name": "DataParl’ Raw",
@@ -122,7 +134,8 @@
       "foreground": "#4A5670",
       "border": "#4A5670",
       "status": "technical",
-      "evidence": "proposal"
+      "evidence": "proposal",
+      "paletteApproved": true
     },
     "data": {
       "name": "DataParl’ Data",
@@ -131,7 +144,8 @@
       "foreground": "#A9B4CC",
       "border": null,
       "status": "technical",
-      "evidence": "proposal"
+      "evidence": "proposal",
+      "paletteApproved": true
     },
     "link": {
       "name": "DataParl’ Link",
@@ -140,7 +154,8 @@
       "foreground": "#FFFFFF",
       "border": null,
       "status": "redirect",
-      "evidence": "proposal"
+      "evidence": "proposal",
+      "paletteApproved": true
     }
   }
 }
