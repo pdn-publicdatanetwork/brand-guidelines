@@ -1,27 +1,27 @@
 # DataParl’ — Brand guidelines
 
-Proposition multisite v1 · 14 décembre 2026 · à valider.
+Proposition multisite v1.1 · 14 décembre 2026 · à valider.
 
 ![Identités](preview.svg)
 
 ## Principes
 
-Conserver le monogramme Σ’ et les couleurs réelles des produits. Ne pas modifier les interfaces ni activer un sous-domaine depuis ce référentiel. Jobs : prune #4E2E53 et lavande #E4BDE9. Assistant : marque ponctuée à grande taille, pleine pour les favicons. Presse : marine et jaune. Aucun changement de production.
+Conserver le monogramme Σ’ et les couleurs réelles des produits. Ne pas modifier les interfaces ni activer un sous-domaine depuis ce référentiel. Jobs : prune #4E2E53 et lavande #E4BDE9. Assistant : marque ponctuée à grande taille, pleine pour les favicons. WWW : marine #14295C, Presse : jaune et encre (proposition), Forms : or pâle et ocre (proposition). Admin et Webmail partagent le rouge ; Mail et Data partagent le marine profond. Le jaune reste la signature de la marque dans les interfaces. Aucun changement de production.
 
 | Service | Fond | Monogramme | Statut | Provenance |
 |---|---|---|---|---|
-| www | `#FFD23F` | `#071A41` | public | confirmed colors |
+| www | `#14295C` | `#FFFFFF` | public | user choice |
 | jobs | `#4E2E53` | `#E4BDE9` | public | confirmed colors |
 | my | `#164DFF` | `#FFFFFF` | private | proposal |
 | admin | `#C8102F` | `#FFFFFF` | private | existing favicon colors |
-| presse | `#101C35` | `#FFD23F` | public | confirmed colors |
+| presse | `#FFD23F` | `#071A41` | public | proposal based on Presse CSS and brand palette |
 | media | `#FFFFFF` | `#071A41` | selective | existing favicon colors |
 | api | `#FFFFFF` | `#164DFF` | paused | proposal |
 | assistant | `#071A41` | `#FFD23F` | reserved | proposal |
-| forms | `#ED7158` | `#102044` | selective | confirmed colors |
+| forms | `#F8E9B5` | `#795600` | selective | proposal based on Forms CSS |
 | auth | `#E5EDFC` | `#164DFF` | private | proposal |
-| webmail | `#14295C` | `#FFFFFF` | private | proposal |
-| mail | `#FFFDF5` | `#C8102F` | technical | proposal |
+| webmail | `#C8102F` | `#FFFFFF` | private | user choice — same as admin |
+| mail | `#050D1F` | `#A9B4CC` | technical | user choice — same as data |
 | raw | `#F8FAFC` | `#4A5670` | technical | proposal |
 | data | `#050D1F` | `#A9B4CC` | technical | proposal |
 | link | `#4A5670` | `#FFFFFF` | redirect | proposal |

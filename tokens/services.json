@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-proposal",
+  "version": "1.1.0-proposal",
   "aliases": {
     "drive": "media",
     "survey": "forms",
@@ -10,11 +10,11 @@
     "www": {
       "name": "DataParl’",
       "host": "www.dataparl.fr",
-      "background": "#FFD23F",
-      "foreground": "#071A41",
+      "background": "#14295C",
+      "foreground": "#FFFFFF",
       "border": null,
       "status": "public",
-      "evidence": "confirmed colors"
+      "evidence": "user choice"
     },
     "jobs": {
       "name": "DataParl’ Jobs",
@@ -46,11 +46,11 @@
     "presse": {
       "name": "DataParl’ — Presse",
       "host": "presse.dataparl.fr",
-      "background": "#101C35",
-      "foreground": "#FFD23F",
+      "background": "#FFD23F",
+      "foreground": "#071A41",
       "border": null,
       "status": "public",
-      "evidence": "confirmed colors"
+      "evidence": "proposal based on Presse CSS and brand palette"
     },
     "media": {
       "name": "DataParl’ Media",
@@ -82,11 +82,11 @@
     "forms": {
       "name": "DataParl’ — Formulaires",
       "host": "forms.dataparl.fr",
-      "background": "#ED7158",
-      "foreground": "#102044",
+      "background": "#F8E9B5",
+      "foreground": "#795600",
       "border": null,
       "status": "selective",
-      "evidence": "confirmed colors"
+      "evidence": "proposal based on Forms CSS"
     },
     "auth": {
       "name": "DataParl’ — Connexion",
@@ -100,20 +100,20 @@
     "webmail": {
       "name": "DataParl’ Webmail",
       "host": "webmail.dataparl.fr",
-      "background": "#14295C",
+      "background": "#C8102F",
       "foreground": "#FFFFFF",
       "border": null,
       "status": "private",
-      "evidence": "proposal"
+      "evidence": "user choice — same as admin"
     },
     "mail": {
       "name": "DataParl’ Mail",
       "host": "mail.dataparl.fr",
-      "background": "#FFFDF5",
-      "foreground": "#C8102F",
-      "border": "#C8102F",
+      "background": "#050D1F",
+      "foreground": "#A9B4CC",
+      "border": null,
       "status": "technical",
-      "evidence": "proposal"
+      "evidence": "user choice — same as data"
     },
     "raw": {
       "name": "DataParl’ Raw",
