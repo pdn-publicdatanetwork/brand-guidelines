@@ -26,12 +26,18 @@ Conserver le monogramme Σ’ et les couleurs réelles des produits. Ne pas modi
 | data | `#050D1F` | `#A9B4CC` | technical | proposal |
 | link | `#4A5670` | `#FFFFFF` | redirect | proposal |
 
+## Typographie
+
+La famille éditoriale de DataParl’ est **Spectral** (600/700) et la famille fonctionnelle est **DM Sans** (400/600/700). Jobs conserve **Playfair Display** et **Inter**. La newsroom utilise Spectral 700 pour sa marque et Arial pour son interface ; Forms v5 utilise une pile système. Voir la [charte typographique détaillée](docs/typography.md) pour les usages, tailles, graisses, interlignages, exceptions et sources ; les [variables CSS](tokens/typography.css) permettent de partager les conventions sans imposer une refonte.
+
 ## Fichiers
 
 - `tokens/services.json` : registre source des variantes et alias ; les statuts ne constituent pas une configuration robots.
-- `tokens/colors.css` : variables CSS.
+- `tokens/colors.css` : variables CSS de couleur.
+- `tokens/typography.css` : variables typographiques.
+- `docs/typography.md` : charte typographique et règles d’usage.
 - `sources/` : géométrie vectorielle issue du SVG Assistant de webapp, et sources Assistant originales non modifiées.
-- `logos/<service>/` : icône SVG pleine, monogrammes transparents et SVG maskable. Assistant : variantes en points supplémentaires.
+- `logos/<service>/` : icône SVG pleine, monogrammes transparents et SVG maskable. Assistant : variantes en points supplémentaires. La planche SVG du README utilise le monogramme plein de compatibilité pour éviter un rendu vide dans les lecteurs SVG ; les variantes ponctuées restent dans le pack.
 - `preview.html` : planche interactive locale.
 - `scripts/build.py` : export PNG et véritable ICO, manifestes optionnels.
 
@@ -66,4 +72,4 @@ Copier les fichiers générés dans le service concerné ; vérifier MIME, statu
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) : règles de conduite.
 - [SECURITY.md](SECURITY.md) : signalement confidentiel des vulnérabilités.
 
-La licence ODbL applicable aux données DataParl’ ne s’étend pas automatiquement aux logos ni à ce référentiel graphique. Éditeur : Public Data Network (PDN).
+La licence ODbL applicable aux données DataParl’ ne s’étend pas automatiquement aux logos ni à ce référentiel graphique. Marque de présentation : DataParl’. Les mentions juridiques du titulaire des droits figurent dans [LICENSE](LICENSE).

@@ -1,0 +1,24 @@
+/* Familles et échelle typographiques de DataParl’.
+   Ces variables supposent que les applications chargent leurs polices.
+   Aucune requête externe et aucune police embarquée. */
+:root {
+  --dp-font-editorial: var(--font-spectral, "Spectral"), Georgia, serif;
+  --dp-font-interface: var(--font-dm-sans, "DM Sans"), system-ui, -apple-system, sans-serif;
+  --dp-font-jobs-title: var(--font-playfair, "Playfair Display"), Georgia, serif;
+  --dp-font-jobs-body: var(--font-inter, "Inter"), system-ui, sans-serif;
+  --dp-font-presse-brand: "Spectral", Georgia, serif;
+  --dp-font-presse-body: Arial, sans-serif;
+  --dp-font-forms: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --dp-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --dp-text-h1: clamp(1.8rem, 4vw, 2.6rem);
+  --dp-text-h2: 1.4rem;
+  --dp-text-h3: 1.1rem;
+  --dp-text-body: 1rem;
+  --dp-text-control: .95rem;
+  --dp-text-meta: .88rem;
+  --dp-weight-regular: 400;
+  --dp-weight-semibold: 600;
+  --dp-weight-bold: 700;
+  --dp-leading-title: 1.2;
+  --dp-leading-body: 1.55;
+}

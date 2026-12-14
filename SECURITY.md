@@ -10,7 +10,7 @@ La branche `main` et la dernière version validée du référentiel sont les ré
 
 Ne pas ouvrir d’issue publique contenant une vulnérabilité exploitable, un secret, des données personnelles ou des preuves d’accès non autorisé.
 
-Utiliser le [formulaire de contact DataParl’](https://forms.dataparl.fr/contact) pour demander un canal confidentiel auprès de Public Data Network, en indiquant le dépôt brand-guidelines. Si la fonction de signalement privé de GitHub est disponible, elle peut également être utilisée.
+Utiliser le [formulaire de contact DataParl’](https://forms.dataparl.fr/contact) pour demander un canal confidentiel auprès de l’équipe DataParl’, en indiquant le dépôt brand-guidelines. Si la fonction de signalement privé de GitHub est disponible, elle peut également être utilisée.
 
 Fournir le fichier ou la version concernés, une description du risque et des étapes de reproduction minimales et non destructives. Ne jamais transmettre de jeton actif, de clé privée, ni de données personnelles dans un signalement initial.
 
