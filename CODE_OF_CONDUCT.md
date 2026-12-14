@@ -15,6 +15,6 @@ Le harcèlement, les insultes, les menaces, la discrimination, la publication no
 
 ## Signalement et application
 
-Contacter l’équipe Public Data Network par le [formulaire de contact DataParl’](https://forms.dataparl.fr/contact), en précisant que le signalement concerne le dépôt brand-guidelines. Ne pas divulguer publiquement les informations sensibles liées à un signalement.
+Contacter l’équipe DataParl’ par le [formulaire de contact DataParl’](https://forms.dataparl.fr/contact), en précisant que le signalement concerne le dépôt brand-guidelines. Ne pas divulguer publiquement les informations sensibles liées à un signalement.
 
 Les responsables du projet peuvent modérer les contenus, demander une correction ou limiter l’accès aux espaces de collaboration selon la gravité des faits. Les signalements seront traités avec discrétion dans la mesure du possible, sans promesse de confidentialité absolue.

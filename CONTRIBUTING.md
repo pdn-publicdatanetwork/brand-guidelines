@@ -1,6 +1,6 @@
 # Contribuer à la charte graphique DataParl’
 
-Ce référentiel est maintenu par Public Data Network. Les modifications de la marque sont soumises à la validation de l’équipe responsable. La consultation publique du dépôt n’implique pas une licence libre ; voir [LICENSE](LICENSE).
+Ce référentiel est maintenu par l’équipe DataParl’. Les modifications de la marque sont soumises à la validation de l’équipe responsable. La consultation publique du dépôt n’implique pas une licence libre ; voir [LICENSE](LICENSE).
 
 ## Proposer une modification
 
@@ -16,7 +16,9 @@ Ce référentiel est maintenu par Public Data Network. Les modifications de la m
 - Ne pas introduire une nouvelle couleur sans expliquer sa provenance et son usage.
 - Ne pas confondre l’identité graphique avec l’état de déploiement ou la politique d’indexation d’un service.
 - Conserver Jobs en prune/lavande, le jaune signature et la variante ponctuée Assistant ; respecter les familles de services validées.
-- Toute évolution significative du monogramme, des couleurs ou des usages doit être validée par PDN et documentée dans le registre.
+- Toute évolution significative du monogramme, des couleurs ou des usages doit être validée par l’équipe DataParl’ et documentée dans le registre.
 - Les mises en production des sites sont distinctes de la fusion d’une PR dans ce dépôt.
+
+Respecter la [charte typographique](docs/typography.md) lors de toute modification des familles, tailles ou graisses.
 
 Respecter le [code de conduite](CODE_OF_CONDUCT.md). Pour une vulnérabilité, suivre [SECURITY.md](SECURITY.md), et non une issue publique.
