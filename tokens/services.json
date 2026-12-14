@@ -1,0 +1,146 @@
+{
+  "version": "1.0.0-proposal",
+  "aliases": {
+    "drive": "media",
+    "survey": "forms",
+    "chat": "assistant",
+    "apex": "www"
+  },
+  "services": {
+    "www": {
+      "name": "DataParl’",
+      "host": "www.dataparl.fr",
+      "background": "#FFD23F",
+      "foreground": "#071A41",
+      "border": null,
+      "status": "public",
+      "evidence": "confirmed colors"
+    },
+    "jobs": {
+      "name": "DataParl’ Jobs",
+      "host": "jobs.dataparl.fr",
+      "background": "#4E2E53",
+      "foreground": "#E4BDE9",
+      "border": null,
+      "status": "public",
+      "evidence": "confirmed colors"
+    },
+    "my": {
+      "name": "DataParl’ — Mon espace",
+      "host": "my.dataparl.fr",
+      "background": "#164DFF",
+      "foreground": "#FFFFFF",
+      "border": null,
+      "status": "private",
+      "evidence": "proposal"
+    },
+    "admin": {
+      "name": "DataParl’ — Administration",
+      "host": "admin.dataparl.fr",
+      "background": "#C8102F",
+      "foreground": "#FFFFFF",
+      "border": null,
+      "status": "private",
+      "evidence": "existing favicon colors"
+    },
+    "presse": {
+      "name": "DataParl’ — Presse",
+      "host": "presse.dataparl.fr",
+      "background": "#101C35",
+      "foreground": "#FFD23F",
+      "border": null,
+      "status": "public",
+      "evidence": "confirmed colors"
+    },
+    "media": {
+      "name": "DataParl’ Media",
+      "host": "media.dataparl.fr",
+      "background": "#FFFFFF",
+      "foreground": "#071A41",
+      "border": "#071A41",
+      "status": "selective",
+      "evidence": "existing favicon colors"
+    },
+    "api": {
+      "name": "DataParl’ API",
+      "host": "api.dataparl.fr",
+      "background": "#FFFFFF",
+      "foreground": "#164DFF",
+      "border": "#164DFF",
+      "status": "paused",
+      "evidence": "proposal"
+    },
+    "assistant": {
+      "name": "DataParl’ Assistant",
+      "host": "assistant.dataparl.fr",
+      "background": "#071A41",
+      "foreground": "#FFD23F",
+      "border": null,
+      "status": "reserved",
+      "evidence": "proposal"
+    },
+    "forms": {
+      "name": "DataParl’ — Formulaires",
+      "host": "forms.dataparl.fr",
+      "background": "#ED7158",
+      "foreground": "#102044",
+      "border": null,
+      "status": "selective",
+      "evidence": "confirmed colors"
+    },
+    "auth": {
+      "name": "DataParl’ — Connexion",
+      "host": "auth.dataparl.fr",
+      "background": "#E5EDFC",
+      "foreground": "#164DFF",
+      "border": null,
+      "status": "private",
+      "evidence": "proposal"
+    },
+    "webmail": {
+      "name": "DataParl’ Webmail",
+      "host": "webmail.dataparl.fr",
+      "background": "#14295C",
+      "foreground": "#FFFFFF",
+      "border": null,
+      "status": "private",
+      "evidence": "proposal"
+    },
+    "mail": {
+      "name": "DataParl’ Mail",
+      "host": "mail.dataparl.fr",
+      "background": "#FFFDF5",
+      "foreground": "#C8102F",
+      "border": "#C8102F",
+      "status": "technical",
+      "evidence": "proposal"
+    },
+    "raw": {
+      "name": "DataParl’ Raw",
+      "host": "raw.dataparl.fr",
+      "background": "#F8FAFC",
+      "foreground": "#4A5670",
+      "border": "#4A5670",
+      "status": "technical",
+      "evidence": "proposal"
+    },
+    "data": {
+      "name": "DataParl’ Data",
+      "host": "data.dataparl.fr",
+      "background": "#050D1F",
+      "foreground": "#A9B4CC",
+      "border": null,
+      "status": "technical",
+      "evidence": "proposal"
+    },
+    "link": {
+      "name": "DataParl’ Link",
+      "host": "link.dataparl.fr",
+      "background": "#4A5670",
+      "foreground": "#FFFFFF",
+      "border": null,
+      "status": "redirect",
+      "evidence": "proposal"
+    }
+  }
+}

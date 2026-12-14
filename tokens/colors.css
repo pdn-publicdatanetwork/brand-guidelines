@@ -1,0 +1,37 @@
+:root {
+  --dp-ink: #071A41;
+  --dp-yellow: #FFD23F;
+  --dp-blue: #164DFF;
+  --dp-coral: #F0444F;
+  --dp-background: #F8FAFC;
+  --dp-www-icon-bg: #FFD23F;
+  --dp-www-icon-fg: #071A41;
+  --dp-jobs-icon-bg: #4E2E53;
+  --dp-jobs-icon-fg: #E4BDE9;
+  --dp-my-icon-bg: #164DFF;
+  --dp-my-icon-fg: #FFFFFF;
+  --dp-admin-icon-bg: #C8102F;
+  --dp-admin-icon-fg: #FFFFFF;
+  --dp-presse-icon-bg: #101C35;
+  --dp-presse-icon-fg: #FFD23F;
+  --dp-media-icon-bg: #FFFFFF;
+  --dp-media-icon-fg: #071A41;
+  --dp-api-icon-bg: #FFFFFF;
+  --dp-api-icon-fg: #164DFF;
+  --dp-assistant-icon-bg: #071A41;
+  --dp-assistant-icon-fg: #FFD23F;
+  --dp-forms-icon-bg: #ED7158;
+  --dp-forms-icon-fg: #102044;
+  --dp-auth-icon-bg: #E5EDFC;
+  --dp-auth-icon-fg: #164DFF;
+  --dp-webmail-icon-bg: #14295C;
+  --dp-webmail-icon-fg: #FFFFFF;
+  --dp-mail-icon-bg: #FFFDF5;
+  --dp-mail-icon-fg: #C8102F;
+  --dp-raw-icon-bg: #F8FAFC;
+  --dp-raw-icon-fg: #4A5670;
+  --dp-data-icon-bg: #050D1F;
+  --dp-data-icon-fg: #A9B4CC;
+  --dp-link-icon-bg: #4A5670;
+  --dp-link-icon-fg: #FFFFFF;
+}
