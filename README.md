@@ -6,7 +6,7 @@ Charte multisite v1.1.0 · validée le 14 décembre 2026.
 
 ## Principes
 
-Conserver le monogramme Σ’ et les couleurs réelles des produits. Ne pas modifier les interfaces ni activer un sous-domaine depuis ce référentiel. Jobs : prune #4E2E53 et lavande #E4BDE9. Assistant : marque ponctuée à grande taille, pleine pour les favicons. WWW : marine #14295C, Presse : jaune et encre, Forms : or pâle et ocre. Admin et Webmail partagent le rouge ; Mail et Data partagent le marine profond. Le jaune reste la signature de la marque dans les interfaces. Aucun changement de production.
+Conserver le monogramme Σ’ et les couleurs réelles des produits. Ne pas modifier les interfaces ni activer un sous-domaine depuis ce référentiel. Jobs : prune #4E2E53 et lavande #E4BDE9. Assistant : monogramme ponctué par défaut, version pleine de secours pour les très petites tailles (16/32 px et ICO). WWW : marine #14295C, Presse : jaune et encre, Forms : or pâle et ocre. Admin et Webmail partagent le rouge ; Mail et Data partagent le marine profond. Le jaune reste la signature de la marque dans les interfaces. Aucun changement de production.
 
 | Service | Fond | Monogramme | Statut | Provenance |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ La famille éditoriale de DataParl’ est **Spectral** (600/700) et la famille f
 - `tokens/typography.css` : variables typographiques.
 - `docs/typography.md` : charte typographique et règles d’usage.
 - `sources/` : géométrie vectorielle issue du SVG Assistant de webapp, et sources Assistant originales non modifiées.
-- `logos/<service>/` : icône SVG pleine, monogrammes transparents et SVG maskable. Assistant : variantes en points supplémentaires. La planche SVG du README utilise le monogramme plein de compatibilité pour éviter un rendu vide dans les lecteurs SVG ; les variantes ponctuées restent dans le pack.
+- `logos/<service>/` : icône SVG pleine, monogrammes transparents et SVG maskable. Assistant : le SVG principal, les variantes ponctuées et la planche utilisent des cercles vectoriels explicites, sans masque ni motif SVG. La version pleine `icon-solid.svg` reste disponible pour les petites tailles et l’ICO ; la variante maskable reste pleine.
 - `preview.html` : planche interactive locale.
 - `scripts/build.py` : export PNG et véritable ICO, manifestes optionnels.
 

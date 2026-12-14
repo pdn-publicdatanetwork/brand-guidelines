@@ -14,8 +14,10 @@ for key, s in services.items():
     def render(source, size):
         return cairosvg.svg2png(url=str(src/source), output_width=size, output_height=size)
     for size in (16,32,48,96):
-        (out/f'favicon-{size}x{size}.png').write_bytes(render('icon.svg',size))
-    img = Image.open(io.BytesIO(render('icon.svg',48))).convert('RGBA')
+        source = 'icon-solid.svg' if key=='assistant' and size<=32 else 'icon.svg'
+        (out/f'favicon-{size}x{size}.png').write_bytes(render(source,size))
+    ico_source = 'icon-solid.svg' if key=='assistant' else 'icon.svg'
+    img = Image.open(io.BytesIO(render(ico_source,48))).convert('RGBA')
     img.save(out/'favicon.ico',format='ICO',sizes=[(16,16),(32,32),(48,48)])
     (out/'apple-touch-icon.png').write_bytes(render('icon.svg',180))
     for size in (192,512):
